@@ -2,7 +2,7 @@ name: UPSC Scraper Cron
 
 on:
   schedule:
-    - cron: '17 */3 * * *'  #Runs automatically every 3 hrs
+    - cron: '17 */3 * * *'  # Runs at minute 17 every 3 hours - avoids ":00" traffic drops
   workflow_dispatch:      # Allows you to trigger it manually via a button
 
 jobs:
