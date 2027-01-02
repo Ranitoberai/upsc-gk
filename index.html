@@ -3,9 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>UPSC Current Affairs • Daily Intel</title>
+  <title>Daily UPSC Current Affairs - IAS Focus</title>
   <meta name="description" content="Daily UPSC CSE current affairs from government sources, mapped to GS papers for fast, noise-free Prelims and Mains preparation." />
   <link rel="canonical" href="https://www.iasfocus.in/" />
+  <!-- Open Graph (WhatsApp, Telegram & Google site-name signal) -->
+  <meta property="og:site_name" content="IAS Focus" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Daily UPSC Current Affairs - IAS Focus" />
+  <meta property="og:description" content="Daily UPSC CSE current affairs from government sources, mapped to GS papers for fast, noise-free Prelims and Mains preparation." />
+  <meta property="og:url" content="https://www.iasfocus.in/" />
+
+  <!-- Google Site Name structured data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "IAS Focus",
+    "alternateName": "iasfocus.in",
+    "url": "https://www.iasfocus.in/"
+  }
+  </script>
+
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
@@ -22,7 +40,7 @@
       <div>
         <div class="flex items-center gap-2 mb-0.5">
           <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
-          <span class="text-[10px] font-bold tracking-widest text-amber-400 uppercase">Your Daily Edge for UPSC CSE</span>
+          <span class="text-[10px] font-bold tracking-widest text-amber-400 uppercase">IAS Focus • Your Daily Edge for UPSC CSE</span>
         </div>
         <h1 class="text-lg font-extrabold text-white tracking-wide">UPSC Current Affairs • 100% Syllabus Mapped | Zero Noise</h1>
       </div>
@@ -391,7 +409,7 @@
           <div>
             <div class="flex justify-between items-center mb-3 text-[10px] font-bold">
               <span class="text-amber-400 uppercase bg-amber-500/10 px-2.5 py-1 rounded border border-amber-500/20">${alert.gs_paper || 'UPSC'}</span>
-              <span class="text-emerald-400 uppercase bg-emerald-950/40 px-2.5 py-1 rounded border border-emerald-500/30">${alert.source || 'PIB'}</span>
+              <span class="text-emerald-400 uppercase bg-emerald-950/40 px-2.5 py-1 rounded border border-emerald-500/30">${alert.source || 'GOVT'}</span>
             </div>
             <h2 class="text-sm font-bold text-white mb-4 leading-snug">${alert.title}</h2>
           </div>
@@ -402,7 +420,7 @@
               </svg>
               ${formattedDate}
             </span>
-            <a href="${alert.link}" target="_blank" class="text-amber-400 hover:underline font-bold text-[11px] flex items-center gap-1">SOURCE ↗</a>
+            <a href="${alert.link}" target="_blank" rel="noopener noreferrer" class="text-amber-400 hover:underline font-bold text-[11px] flex items-center gap-1">SOURCE ↗</a>
           </div>`;
         container.appendChild(card);
       });
@@ -425,6 +443,7 @@
             </p>
             <button onclick="${buttonAction}" class="bg-amber-500 hover:bg-amber-400 text-slate-950 px-8 py-3 rounded-xl text-sm font-bold transition shadow-[0_0_20px_rgba(245,158,11,0.25)] cursor-pointer">
               ${buttonText}
+              <p class="text-[11px] text-slate-400 mt-3">Works out to just ₹50/month, billed annually.</p>
             </button>
           </div>
         `;
